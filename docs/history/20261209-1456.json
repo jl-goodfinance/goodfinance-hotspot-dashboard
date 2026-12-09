@@ -1,0 +1,2368 @@
+{
+ "stay": {
+  "kw": {},
+  "news": {},
+  "trend": {}
+ },
+ "updated": "2026-12-09 14:56",
+ "fetched": {
+  "trends": "2026-12-09 14:56",
+  "news": "2026-12-09 14:58",
+  "twse": "2026-12-09 14:58",
+  "ptt": "2026-12-09 14:58",
+  "watch": "2026-12-09 14:58",
+  "social": "2026-08-16 09:16",
+  "taiex": "2026-12-09 14:58",
+  "yt": "2026-12-09 14:58"
+ },
+ "trends": [
+  {
+   "kw": "2408",
+   "traffic": "500+",
+   "news": [],
+   "cat": "股票交易"
+  },
+  {
+   "kw": "台鐵事故",
+   "traffic": "200+",
+   "news": [
+    "台北車站驚傳落軌！清潔員「連人帶垃圾車」跌落",
+    "台鐵連2天清潔車落軌！ 遭自強號撞上垃圾噴滿地 | 華視新聞",
+    "北車58歲員工「連人帶車」落軌！鐵路警回應了"
+   ],
+   "cat": null
+  },
+  {
+   "kw": "stop asian hate",
+   "traffic": "200+",
+   "news": [
+    "Why two teens charged with murder in NY subway beating may face very different fates",
+    "'They beat him to death for nothing': Colleagues of subway attack victim recall a family man",
+    "Teenage boys face murder charges in death of Brooklyn chef. Just years apart in age, their fates could look very different"
+   ],
+   "cat": null
+  },
+  {
+   "kw": "霜 淇 淋",
+   "traffic": "200+",
+   "news": [
+    "星巴克買一送一12/7「限時1天」！焦糖瑪奇朵、星冰樂、太妃核果那堤都有？加碼「第2杯半價」優惠期間曝光",
+    "全家拿鐵10元「只有5天」！厚濃抹茶10元　7-11咖啡買12送12寄杯",
+    "限時「5元咖啡」截止！「熱門超商」祭出美式買12送12"
+   ],
+   "cat": null
+  },
+  {
+   "kw": "黃仁勳國會作證稱不記得百次對輝達與台積電業務往來的影響",
+   "traffic": "200+",
+   "news": [],
+   "cat": "股票交易"
+  },
+  {
+   "kw": "2368",
+   "traffic": "200+",
+   "news": [],
+   "cat": "股票交易"
+  },
+  {
+   "kw": "asian",
+   "traffic": "100+",
+   "news": [
+    "Asian stocks fell across the board amid lingering AI concerns and ahead of the Fed's policy decision",
+    "Asian stocks reverse as traders gear up for Fed announcement",
+    "Asia Tech Shares Slide as AI Doubts Persist; Fed Rate Call Looms, RBNZ Hikes to 3.0%"
+   ],
+   "cat": "總經"
+  },
+  {
+   "kw": "smci",
+   "traffic": "100+",
+   "news": [
+    "Super Micro Computer: 44% Of Total Revenue Came From One Customer, Should You Worry?",
+    "SMCI Plunges 31% in a Year: Should You Buy, Sell or Hold the Stock?",
+    "Super Micro Just Posted a $19.9 Billion Quarter. Why Is the Stock Down 48% in Six Months?"
+   ],
+   "cat": "總經"
+  },
+  {
+   "kw": "6919",
+   "traffic": "100+",
+   "news": [],
+   "cat": "股票交易"
+  },
+  {
+   "kw": "2890",
+   "traffic": "100+",
+   "news": [],
+   "cat": "股票交易"
+  }
+ ],
+ "fin_trends": [
+  {
+   "kw": "2408",
+   "traffic": "500+",
+   "news": [],
+   "cat": "股票交易"
+  },
+  {
+   "kw": "黃仁勳國會作證稱不記得百次對輝達與台積電業務往來的影響",
+   "traffic": "200+",
+   "news": [],
+   "cat": "股票交易"
+  },
+  {
+   "kw": "2368",
+   "traffic": "200+",
+   "news": [],
+   "cat": "股票交易"
+  },
+  {
+   "kw": "asian",
+   "traffic": "100+",
+   "news": [
+    "Asian stocks fell across the board amid lingering AI concerns and ahead of the Fed's policy decision",
+    "Asian stocks reverse as traders gear up for Fed announcement",
+    "Asia Tech Shares Slide as AI Doubts Persist; Fed Rate Call Looms, RBNZ Hikes to 3.0%"
+   ],
+   "cat": "總經"
+  },
+  {
+   "kw": "smci",
+   "traffic": "100+",
+   "news": [
+    "Super Micro Computer: 44% Of Total Revenue Came From One Customer, Should You Worry?",
+    "SMCI Plunges 31% in a Year: Should You Buy, Sell or Hold the Stock?",
+    "Super Micro Just Posted a $19.9 Billion Quarter. Why Is the Stock Down 48% in Six Months?"
+   ],
+   "cat": "總經"
+  },
+  {
+   "kw": "6919",
+   "traffic": "100+",
+   "news": [],
+   "cat": "股票交易"
+  },
+  {
+   "kw": "2890",
+   "traffic": "100+",
+   "news": [],
+   "cat": "股票交易"
+  }
+ ],
+ "kw_by_cat": {
+  "固定收益": [],
+  "融資": [],
+  "財富管理": [],
+  "總經": [],
+  "股票交易": []
+ },
+ "news_by_cat": {
+  "固定收益": [],
+  "融資": [],
+  "財富管理": [],
+  "總經": [],
+  "股票交易": []
+ },
+ "cat_counts": {},
+ "twse": [
+  {
+   "code": "00406A",
+   "name": "主動中信台灣收益"
+  },
+  {
+   "code": "00685L",
+   "name": "群益臺灣加權正2"
+  },
+  {
+   "code": "00631L",
+   "name": "元大台灣50正2"
+  },
+  {
+   "code": "00632R",
+   "name": "元大台灣50反1"
+  },
+  {
+   "code": "00981A",
+   "name": "主動統一台股增長"
+  },
+  {
+   "code": "00919",
+   "name": "群益台灣精選高息"
+  },
+  {
+   "code": "00992A",
+   "name": "主動群益科技創新"
+  },
+  {
+   "code": "009816",
+   "name": "凱基台灣TOP50"
+  },
+  {
+   "code": "1802",
+   "name": "台玻"
+  },
+  {
+   "code": "0050",
+   "name": "元大台灣50"
+  }
+ ],
+ "twse_date": "20261209",
+ "gooaye": {
+  "ep": "EP720 | 🌰",
+  "ep_date": "05 Dec 2026",
+  "news": [
+   {
+    "title": "騰雲（6870）孟恭加持與股癌出貨－熱門話題｜股市爆料同學會 - CMoney",
+    "date": "03 Dec 2026",
+    "dt": "2026-12-03 16:02:31+08:00"
+   },
+   {
+    "title": "第六屆500盤評審／「股癌」謝孟恭：從「CP值」到「美味至上」　好吃才是最高標準 - 500輯",
+    "date": "21 Sep 2026",
+    "dt": "2026-09-21 15:00:00+08:00"
+   },
+   {
+    "title": "文策院與「股癌」合作助攻台灣遊戲業 邀獨立遊戲展「G-EIGHT」一同參與 - 上報",
+    "date": "09 Nov 2026",
+    "dt": "2026-11-09 16:00:00+08:00"
+   }
+  ]
+ },
+ "banini": [
+  {
+   "title": "巴逆逆入手這1檔台股秒翻黑！網嚇傻：根本能掌控台灣 - Yahoo股市",
+   "date": "02 Dec 2026",
+   "dt": "2026-12-02 16:11:00+08:00"
+  },
+  {
+   "title": "台股崩逾2000點！巴逆逆悲喊：我...快...不行了 - 三立新聞",
+   "date": "07 Dec 2026",
+   "dt": "2026-12-07 15:47:16+08:00"
+  },
+  {
+   "title": "【巴逆逆崩潰「此生不再碰國巨」 一票洗版狂謝！內行卻揪2貓膩】\n看來國巨有救了！  （#01J） - Facebook",
+   "date": "07 Dec 2026",
+   "dt": "2026-12-07 16:00:00+08:00"
+  }
+ ],
+ "ptt": [
+  {
+   "title": "[新聞] 輝達又爆重大危機？傳PwC考慮辭掉會計職",
+   "url": "https://www.ptt.cc/bbs/Stock/M.1796795207.A.3D3.html",
+   "date": "12/09"
+  },
+  {
+   "title": "[新聞] 主計總處：今年通膨估2.07％ 相對平穩",
+   "url": "https://www.ptt.cc/bbs/Stock/M.1796775063.A.48E.html",
+   "date": "12/09"
+  },
+  {
+   "title": "[請益]  現在還有人在抄底嗎？",
+   "url": "https://www.ptt.cc/bbs/Stock/M.1796785756.A.3C1.html",
+   "date": "12/09"
+  },
+  {
+   "title": "[新聞] 台灣11月CPI年增2.53%！連7月破警戒線",
+   "url": "https://www.ptt.cc/bbs/Stock/M.1796745333.A.86F.html",
+   "date": "12/08"
+  },
+  {
+   "title": "[新聞] 台肥新產品上市 台日攜手研發「武粒」緩釋肥 打造智慧稻作新",
+   "url": "https://www.ptt.cc/bbs/Stock/M.1796725346.A.06C.html",
+   "date": "12/08"
+  },
+  {
+   "title": "[標的] 國泰金垃圾出清空",
+   "url": "https://www.ptt.cc/bbs/Stock/M.1796706289.A.576.html",
+   "date": "12/08"
+  },
+  {
+   "title": "[情報] 115年12月08日 三大法人買賣金額統計表",
+   "url": "https://www.ptt.cc/bbs/Stock/M.1796713536.A.439.html",
+   "date": "12/08"
+  },
+  {
+   "title": "[創作] 閒聊語音版",
+   "url": "https://www.ptt.cc/bbs/Stock/M.1796694740.A.2D0.html",
+   "date": "12/08"
+  },
+  {
+   "title": "Re: [新聞] 特朗普：臺積電將在美國生產全球首顆 1.4",
+   "url": "https://www.ptt.cc/bbs/Stock/M.1796640951.A.313.html",
+   "date": "12/07"
+  },
+  {
+   "title": "[新聞] 中國若參與 Anthropic執行長支持全球暫停",
+   "url": "https://www.ptt.cc/bbs/Stock/M.1796652367.A.334.html",
+   "date": "12/07"
+  }
+ ],
+ "watch": {
+  "fetched": "2026-12-09 14:58",
+  "series": {
+   "開戶": [
+    93,
+    78,
+    76,
+    45,
+    52,
+    90,
+    82,
+    85,
+    74,
+    72,
+    41,
+    55,
+    94,
+    71,
+    92,
+    74,
+    45,
+    27,
+    35,
+    42,
+    99,
+    89,
+    98,
+    88,
+    49,
+    52,
+    88,
+    98,
+    100,
+    85,
+    41,
+    38,
+    55,
+    94,
+    91,
+    89,
+    99,
+    79,
+    36,
+    52,
+    93,
+    97,
+    86,
+    67,
+    31,
+    27,
+    38,
+    49,
+    96,
+    87,
+    79,
+    78,
+    31,
+    55,
+    84,
+    94,
+    92,
+    84,
+    93,
+    44,
+    51,
+    97,
+    86,
+    87,
+    91,
+    75,
+    34,
+    44,
+    74,
+    81,
+    77,
+    69,
+    71,
+    46,
+    48,
+    98,
+    80,
+    71,
+    81,
+    65,
+    24,
+    39,
+    76,
+    75,
+    70,
+    72,
+    65,
+    35,
+    44,
+    79,
+    69,
+    85
+   ],
+   "定期定額": [
+    32,
+    33,
+    29,
+    17,
+    21,
+    28,
+    27,
+    31,
+    30,
+    27,
+    25,
+    0,
+    0,
+    17,
+    25,
+    29,
+    20,
+    18,
+    20,
+    19,
+    35,
+    31,
+    34,
+    28,
+    20,
+    23,
+    50,
+    42,
+    44,
+    35,
+    19,
+    20,
+    23,
+    37,
+    35,
+    30,
+    39,
+    34,
+    16,
+    22,
+    25,
+    24,
+    20,
+    23,
+    16,
+    18,
+    14,
+    16,
+    31,
+    32,
+    23,
+    22,
+    10,
+    18,
+    18,
+    28,
+    35,
+    35,
+    53,
+    20,
+    17,
+    38,
+    28,
+    26,
+    23,
+    23,
+    21,
+    17,
+    30,
+    25,
+    21,
+    20,
+    28,
+    16,
+    20,
+    35,
+    41,
+    26,
+    22,
+    16,
+    8,
+    10,
+    21,
+    24,
+    22,
+    23,
+    22,
+    15,
+    15,
+    31,
+    20,
+    19
+   ],
+   "固定收益": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    5,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    2
+   ],
+   "保本保息": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "美好證券": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    6,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  "last_date": "2026年12月9日"
+ },
+ "social": {
+  "updated": "2026-08-16 09:16",
+  "insight": "兩人這幾天正好一冷一熱。股癌連著拆 AI 的變現路徑：Google 走了 Jeff Dean、Demis 也準下車，Cloud 成績漂亮反被解讀成算力拿去外賣而非自用；Cloudflare 2Q 營收年增 36%，agent 大軍把爬網次數翻上好幾倍，分潤卻沒人說得清，他問的其實是誰真的收得到租。巴逆逆則在情緒的另一端，從「站不住的感覺、有賺就該跑」一路喊到「又要崩了嗎，我是不是該盡貴金屬了」，還順手點名 00410A 這次沒破發。對照 8/10 大盤反彈 702 點站回 44928、成交量卻縮到 8762 億，熱搜是黃金、CPO 與算力 ETF：指數在漲、散戶想跑，反指標喊撤往往代表這波還沒走完。建議用她那句「該盡貴金屬了」開場，骨幹接股癌的算力自用與分潤之辯，收在 ETF 單元談怎麼用產業數據取代盤感。",
+  "gooaye": [
+   {
+    "t": "17h",
+    "text": "EP688 |  我發現光是走路走好就有難度 本集節目由喬致庸國際有限公司贊助 不知道大家有沒有發現，每次要出國，才會突然覺得自己的行李箱需要升級！ 輪子不好推、東西不好拿，甚至都要把整個箱子攤開，像在機場辦家家酒。 如果剛好想換新的，可以看看這款Arowana河馬2.0前開式／側開式煞車行李箱。 全新羅馬柱外型簡約耐",
+    "link": "https://www.facebook.com/Gooaye/posts/pfbid0KWUtsbBmqKGEfBb2LEK1yMkh67K56PvyLsTqkqWKn1XYiHAJZ3SfWBrypecaPqZ8l"
+   },
+   {
+    "t": "1d",
+    "text": "第一波壓力測試過關了，後面還有好幾波 內部人出售閉鎖到期或是公司高層賣股永遠都是很好的吃瓜故事，一般來說短期的價格影響一定有，且高機率發生在事件日之前，也就是預期的階段就先摔 長期來看放出充足流動性會偏向正向看待，還是回歸公司本體體質 除了 spacex，另一個關注熱點 cerebras 也準備解除封鎖大套現啦",
+    "link": "https://www.facebook.com/Gooaye/posts/pfbid02eQBj5jYSjhf4H2wNYky44qTNvEjbKT5SyCm7r4YR8fiGtUV9pUNZCjsJnmyjScfyl"
+   }
+  ],
+  "banini": [
+   {
+    "t": "9h",
+    "text": "外賣好貴， 但是家裡真的沒有東西可以吃了啊",
+    "link": "https://www.facebook.com/reel/1468611061957886/"
+   },
+   {
+    "t": "14h",
+    "text": "好，大概16秒  但是還是會痛啊",
+    "link": "https://www.facebook.com/reel/1367447982168379/"
+   },
+   {
+    "t": "13h",
+    "text": "我想出去騎車，結果雨越來越大是哪招啦 今天乾脆不出門不化妝了(⊙ω⊙)",
+    "link": "https://www.facebook.com/DieWithoutBang/posts/pfbid0tHPjyE6w37ohFWTfC7ERM1fY3QDvxuEkGfBzRY5MxV9ZNQYXas22DY1isSJJ4AfZl"
+   },
+   {
+    "t": "1d",
+    "text": "約好9月底做大醫美手術了(⊙ω⊙)/  不過不是臉_(:_」∠)_⋯ 大家要失望了，表示臉不會變正 我要去做什麼螞蟻腰了⋯ 感覺復原要hen久～ 有點害怕⋯ 哈哈哈哈 今天持續的研究熱門reels, 然後發現 果然長的漂亮身材好，根本不用想梗或擦邊啊！（握拳） 看著我的擦邊帳號的觸及⋯ 果然問題是在臉跟身材嗎！？！？（",
+    "link": "https://www.facebook.com/DieWithoutBang/posts/pfbid0XSYdhtwauvQ7KbzKZyfAC6jFuBJLuZoUoY9GyTGKnuxMZ6EzeJ6xYGnjbbDb888wl"
+   },
+   {
+    "t": "1d",
+    "text": "你說紅色是你最愛的顏色 你說沒有漲那又如何 怎麼了～你怎麼了？ 看到美股那最燦爛的費半 看到那美光5啪先的漲幅 怎麼了 你沒漲了？  是不是我錯了 看錯了 盤黃著 手抖著 凝望著 你跌了 都回不去了 像從前漲著～",
+    "link": "https://www.facebook.com/DieWithoutBang/posts/pfbid031xyALtXFMR5Xkxa4nkmhQNwygZuTNdY5hNnZSu7ihAeRUkceegixU54kS41hT5qKl"
+   }
+  ],
+  "insight_stale": true
+ },
+ "taiex": {
+  "days": [
+   {
+    "date": "2026-01-02",
+    "index": 29349.81,
+    "amount": null,
+    "tpex": null
+   },
+   {
+    "date": "2026-01-05",
+    "index": 30105.04,
+    "amount": null,
+    "tpex": null
+   },
+   {
+    "date": "2026-01-06",
+    "index": 30576.3,
+    "amount": null,
+    "tpex": null
+   },
+   {
+    "date": "2026-01-07",
+    "index": 30435.47,
+    "amount": null,
+    "tpex": null
+   },
+   {
+    "date": "2026-01-08",
+    "index": 30360.55,
+    "amount": null,
+    "tpex": null
+   },
+   {
+    "date": "2026-01-09",
+    "index": 30288.96,
+    "amount": null,
+    "tpex": null
+   },
+   {
+    "date": "2026-01-12",
+    "index": 30567.29,
+    "amount": null,
+    "tpex": null
+   },
+   {
+    "date": "2026-01-13",
+    "index": 30707.22,
+    "amount": null,
+    "tpex": null
+   },
+   {
+    "date": "2026-01-14",
+    "index": 30941.78,
+    "amount": null,
+    "tpex": null
+   },
+   {
+    "date": "2026-01-15",
+    "index": 30810.58,
+    "amount": null,
+    "tpex": null
+   },
+   {
+    "date": "2026-01-16",
+    "index": 31408.7,
+    "amount": null,
+    "tpex": null
+   },
+   {
+    "date": "2026-01-19",
+    "index": 31639.29,
+    "amount": null,
+    "tpex": null
+   },
+   {
+    "date": "2026-01-20",
+    "index": 31759.99,
+    "amount": null,
+    "tpex": null
+   },
+   {
+    "date": "2026-01-21",
+    "index": 31246.37,
+    "amount": null,
+    "tpex": null
+   },
+   {
+    "date": "2026-01-22",
+    "index": 31746.08,
+    "amount": null,
+    "tpex": null
+   },
+   {
+    "date": "2026-01-23",
+    "index": 31961.51,
+    "amount": null,
+    "tpex": null
+   },
+   {
+    "date": "2026-01-26",
+    "index": 32064.52,
+    "amount": null,
+    "tpex": null
+   },
+   {
+    "date": "2026-01-27",
+    "index": 32317.92,
+    "amount": null,
+    "tpex": null
+   },
+   {
+    "date": "2026-01-28",
+    "index": 32803.82,
+    "amount": null,
+    "tpex": null
+   },
+   {
+    "date": "2026-01-29",
+    "index": 32536.27,
+    "amount": null,
+    "tpex": null
+   },
+   {
+    "date": "2026-01-30",
+    "index": 32063.75,
+    "amount": null,
+    "tpex": null
+   },
+   {
+    "date": "2026-02-02",
+    "index": 31624.03,
+    "amount": null,
+    "tpex": null
+   },
+   {
+    "date": "2026-02-03",
+    "index": 32195.36,
+    "amount": null,
+    "tpex": null
+   },
+   {
+    "date": "2026-02-04",
+    "index": 32289.81,
+    "amount": null,
+    "tpex": null
+   },
+   {
+    "date": "2026-02-05",
+    "index": 31801.27,
+    "amount": null,
+    "tpex": null
+   },
+   {
+    "date": "2026-02-06",
+    "index": 31782.92,
+    "amount": null,
+    "tpex": null
+   },
+   {
+    "date": "2026-02-09",
+    "index": 32404.62,
+    "amount": null,
+    "tpex": null
+   },
+   {
+    "date": "2026-02-10",
+    "index": 33072.97,
+    "amount": null,
+    "tpex": null
+   },
+   {
+    "date": "2026-02-11",
+    "index": 33605.71,
+    "amount": null,
+    "tpex": null
+   },
+   {
+    "date": "2026-02-23",
+    "index": 33773.26,
+    "amount": null,
+    "tpex": null
+   },
+   {
+    "date": "2026-02-24",
+    "index": 34700.82,
+    "amount": null,
+    "tpex": null
+   },
+   {
+    "date": "2026-02-25",
+    "index": 35413.07,
+    "amount": null,
+    "tpex": null
+   },
+   {
+    "date": "2026-02-26",
+    "index": 35414.49,
+    "amount": null,
+    "tpex": null
+   },
+   {
+    "date": "2026-03-02",
+    "index": 35095.09,
+    "amount": null,
+    "tpex": null
+   },
+   {
+    "date": "2026-03-03",
+    "index": 34323.65,
+    "amount": null,
+    "tpex": null
+   },
+   {
+    "date": "2026-03-04",
+    "index": 32828.88,
+    "amount": null,
+    "tpex": null
+   },
+   {
+    "date": "2026-03-05",
+    "index": 33672.94,
+    "amount": null,
+    "tpex": null
+   },
+   {
+    "date": "2026-03-06",
+    "index": 33599.54,
+    "amount": null,
+    "tpex": null
+   },
+   {
+    "date": "2026-03-09",
+    "index": 32110.42,
+    "amount": null,
+    "tpex": null
+   },
+   {
+    "date": "2026-03-10",
+    "index": 32771.87,
+    "amount": null,
+    "tpex": null
+   },
+   {
+    "date": "2026-03-11",
+    "index": 34114.19,
+    "amount": null,
+    "tpex": null
+   },
+   {
+    "date": "2026-03-12",
+    "index": 33581.86,
+    "amount": null,
+    "tpex": null
+   },
+   {
+    "date": "2026-03-13",
+    "index": 33400.32,
+    "amount": null,
+    "tpex": null
+   },
+   {
+    "date": "2026-03-16",
+    "index": 33342.51,
+    "amount": null,
+    "tpex": null
+   },
+   {
+    "date": "2026-03-17",
+    "index": 33836.57,
+    "amount": null,
+    "tpex": null
+   },
+   {
+    "date": "2026-03-18",
+    "index": 34348.58,
+    "amount": null,
+    "tpex": null
+   },
+   {
+    "date": "2026-03-19",
+    "index": 33689.68,
+    "amount": null,
+    "tpex": null
+   },
+   {
+    "date": "2026-03-20",
+    "index": 33543.88,
+    "amount": null,
+    "tpex": null
+   },
+   {
+    "date": "2026-03-23",
+    "index": 32722.5,
+    "amount": null,
+    "tpex": null
+   },
+   {
+    "date": "2026-03-24",
+    "index": 32612.24,
+    "amount": null,
+    "tpex": null
+   },
+   {
+    "date": "2026-03-25",
+    "index": 33439.11,
+    "amount": null,
+    "tpex": null
+   },
+   {
+    "date": "2026-03-26",
+    "index": 33337.62,
+    "amount": null,
+    "tpex": null
+   },
+   {
+    "date": "2026-03-27",
+    "index": 33112.59,
+    "amount": null,
+    "tpex": null
+   },
+   {
+    "date": "2026-03-30",
+    "index": 32518.16,
+    "amount": null,
+    "tpex": null
+   },
+   {
+    "date": "2026-03-31",
+    "index": 31722.99,
+    "amount": null,
+    "tpex": null
+   },
+   {
+    "date": "2026-04-01",
+    "index": 33174.82,
+    "amount": null,
+    "tpex": null
+   },
+   {
+    "date": "2026-04-02",
+    "index": 32572.43,
+    "amount": null,
+    "tpex": null
+   },
+   {
+    "date": "2026-04-07",
+    "index": 33229.82,
+    "amount": null,
+    "tpex": null
+   },
+   {
+    "date": "2026-04-08",
+    "index": 34761.38,
+    "amount": null,
+    "tpex": null
+   },
+   {
+    "date": "2026-04-09",
+    "index": 34861.16,
+    "amount": null,
+    "tpex": null
+   },
+   {
+    "date": "2026-04-10",
+    "index": 35417.83,
+    "amount": null,
+    "tpex": null
+   },
+   {
+    "date": "2026-04-13",
+    "index": 35457.29,
+    "amount": null,
+    "tpex": null
+   },
+   {
+    "date": "2026-04-14",
+    "index": 36296.12,
+    "amount": null,
+    "tpex": null
+   },
+   {
+    "date": "2026-04-15",
+    "index": 36722.14,
+    "amount": null,
+    "tpex": null
+   },
+   {
+    "date": "2026-04-16",
+    "index": 37132.02,
+    "amount": null,
+    "tpex": null
+   },
+   {
+    "date": "2026-04-17",
+    "index": 36804.34,
+    "amount": null,
+    "tpex": null
+   },
+   {
+    "date": "2026-04-20",
+    "index": 36958.8,
+    "amount": null,
+    "tpex": null
+   },
+   {
+    "date": "2026-04-21",
+    "index": 37605.11,
+    "amount": null,
+    "tpex": null
+   },
+   {
+    "date": "2026-04-22",
+    "index": 37878.47,
+    "amount": null,
+    "tpex": null
+   },
+   {
+    "date": "2026-04-23",
+    "index": 37714.15,
+    "amount": null,
+    "tpex": null
+   },
+   {
+    "date": "2026-04-24",
+    "index": 38932.4,
+    "amount": null,
+    "tpex": null
+   },
+   {
+    "date": "2026-04-27",
+    "index": 39616.63,
+    "amount": null,
+    "tpex": null
+   },
+   {
+    "date": "2026-04-28",
+    "index": 39521.73,
+    "amount": null,
+    "tpex": null
+   },
+   {
+    "date": "2026-04-29",
+    "index": 39303.5,
+    "amount": null,
+    "tpex": null
+   },
+   {
+    "date": "2026-04-30",
+    "index": 38926.63,
+    "amount": null,
+    "tpex": null
+   },
+   {
+    "date": "2026-05-04",
+    "index": 40705.14,
+    "amount": null,
+    "tpex": null
+   },
+   {
+    "date": "2026-05-05",
+    "index": 40769.29,
+    "amount": null,
+    "tpex": null
+   },
+   {
+    "date": "2026-05-06",
+    "index": 41138.85,
+    "amount": null,
+    "tpex": null
+   },
+   {
+    "date": "2026-05-07",
+    "index": 41933.78,
+    "amount": null,
+    "tpex": null
+   },
+   {
+    "date": "2026-05-08",
+    "index": 41603.94,
+    "amount": null,
+    "tpex": null
+   },
+   {
+    "date": "2026-05-11",
+    "index": 41790.06,
+    "amount": null,
+    "tpex": null
+   },
+   {
+    "date": "2026-05-12",
+    "index": 41898.32,
+    "amount": null,
+    "tpex": null
+   },
+   {
+    "date": "2026-05-13",
+    "index": 41374.5,
+    "amount": null,
+    "tpex": null
+   },
+   {
+    "date": "2026-05-14",
+    "index": 41751.75,
+    "amount": null,
+    "tpex": null
+   },
+   {
+    "date": "2026-05-15",
+    "index": 41172.36,
+    "amount": null,
+    "tpex": null
+   },
+   {
+    "date": "2026-05-18",
+    "index": 40891.82,
+    "amount": null,
+    "tpex": null
+   },
+   {
+    "date": "2026-05-19",
+    "index": 40175.56,
+    "amount": null,
+    "tpex": null
+   },
+   {
+    "date": "2026-05-20",
+    "index": 40020.82,
+    "amount": null,
+    "tpex": null
+   },
+   {
+    "date": "2026-05-21",
+    "index": 41368.21,
+    "amount": null,
+    "tpex": null
+   },
+   {
+    "date": "2026-05-22",
+    "index": 42267.97,
+    "amount": null,
+    "tpex": null
+   },
+   {
+    "date": "2026-05-25",
+    "index": 43644.4,
+    "amount": null,
+    "tpex": null
+   },
+   {
+    "date": "2026-05-26",
+    "index": 43525.37,
+    "amount": null,
+    "tpex": null
+   },
+   {
+    "date": "2026-05-27",
+    "index": 44256.8,
+    "amount": null,
+    "tpex": null
+   },
+   {
+    "date": "2026-05-28",
+    "index": 43636.44,
+    "amount": null,
+    "tpex": null
+   },
+   {
+    "date": "2026-05-29",
+    "index": 44732.94,
+    "amount": null,
+    "tpex": null
+   },
+   {
+    "date": "2026-06-01",
+    "index": 45337.91,
+    "amount": null,
+    "tpex": null
+   },
+   {
+    "date": "2026-06-02",
+    "index": 45557.31,
+    "amount": null,
+    "tpex": null
+   },
+   {
+    "date": "2026-06-03",
+    "index": 46459.16,
+    "amount": null,
+    "tpex": null
+   },
+   {
+    "date": "2026-06-04",
+    "index": 45677.46,
+    "amount": null,
+    "tpex": null
+   },
+   {
+    "date": "2026-06-05",
+    "index": 45070.94,
+    "amount": null,
+    "tpex": null
+   },
+   {
+    "date": "2026-06-08",
+    "index": 43502.78,
+    "amount": null,
+    "tpex": null
+   },
+   {
+    "date": "2026-06-09",
+    "index": 44704.44,
+    "amount": null,
+    "tpex": null
+   },
+   {
+    "date": "2026-06-10",
+    "index": 43225.54,
+    "amount": null,
+    "tpex": null
+   },
+   {
+    "date": "2026-06-11",
+    "index": 43149.46,
+    "amount": null,
+    "tpex": null
+   },
+   {
+    "date": "2026-06-12",
+    "index": 44169.04,
+    "amount": null,
+    "tpex": null
+   },
+   {
+    "date": "2026-06-15",
+    "index": 45396.99,
+    "amount": null,
+    "tpex": null
+   },
+   {
+    "date": "2026-06-16",
+    "index": 45809.19,
+    "amount": null,
+    "tpex": null
+   },
+   {
+    "date": "2026-06-17",
+    "index": 45877.39,
+    "amount": null,
+    "tpex": null
+   },
+   {
+    "date": "2026-06-18",
+    "index": 46465.2,
+    "amount": null,
+    "tpex": null
+   },
+   {
+    "date": "2026-06-22",
+    "index": 47741.51,
+    "amount": null,
+    "tpex": null
+   },
+   {
+    "date": "2026-06-23",
+    "index": 47100.65,
+    "amount": null,
+    "tpex": null
+   },
+   {
+    "date": "2026-06-24",
+    "index": 46043.6,
+    "amount": null,
+    "tpex": null
+   },
+   {
+    "date": "2026-06-25",
+    "index": 46255.26,
+    "amount": null,
+    "tpex": null
+   },
+   {
+    "date": "2026-06-26",
+    "index": 44571.76,
+    "amount": null,
+    "tpex": null
+   },
+   {
+    "date": "2026-06-29",
+    "index": 44999.9,
+    "amount": null,
+    "tpex": null
+   },
+   {
+    "date": "2026-06-30",
+    "index": 46125.91,
+    "amount": null,
+    "tpex": null
+   },
+   {
+    "date": "2026-07-01",
+    "index": 47018.99,
+    "amount": 13678,
+    "tpex": null
+   },
+   {
+    "date": "2026-07-02",
+    "index": 46744.16,
+    "amount": 10836,
+    "tpex": null
+   },
+   {
+    "date": "2026-07-03",
+    "index": 46780.62,
+    "amount": 10780,
+    "tpex": null
+   },
+   {
+    "date": "2026-07-06",
+    "index": 46556.39,
+    "amount": 10644,
+    "tpex": null
+   },
+   {
+    "date": "2026-07-07",
+    "index": 45479.11,
+    "amount": 12281,
+    "tpex": null
+   },
+   {
+    "date": "2026-07-08",
+    "index": 45734.41,
+    "amount": 10046,
+    "tpex": null
+   },
+   {
+    "date": "2026-07-09",
+    "index": 45354.61,
+    "amount": 9968,
+    "tpex": null
+   },
+   {
+    "date": "2026-07-13",
+    "index": 45380.52,
+    "amount": 10677,
+    "tpex": null
+   },
+   {
+    "date": "2026-07-14",
+    "index": 44737.95,
+    "amount": 12452,
+    "tpex": null
+   },
+   {
+    "date": "2026-07-15",
+    "index": 45631.59,
+    "amount": 10244,
+    "tpex": null
+   },
+   {
+    "date": "2026-07-16",
+    "index": 45624.98,
+    "amount": 9332,
+    "tpex": null
+   },
+   {
+    "date": "2026-07-17",
+    "index": 42671.27,
+    "amount": 13332,
+    "tpex": null
+   },
+   {
+    "date": "2026-07-20",
+    "index": 42449.7,
+    "amount": 10415,
+    "tpex": null
+   },
+   {
+    "date": "2026-07-21",
+    "index": 44232.87,
+    "amount": 8663,
+    "tpex": null
+   },
+   {
+    "date": "2026-07-22",
+    "index": 44825.78,
+    "amount": 10260,
+    "tpex": null
+   },
+   {
+    "date": "2026-07-23",
+    "index": 44850.81,
+    "amount": 9306,
+    "tpex": null
+   },
+   {
+    "date": "2026-07-24",
+    "index": 43654.84,
+    "amount": 8271,
+    "tpex": null
+   },
+   {
+    "date": "2026-07-27",
+    "index": 43634.19,
+    "amount": 7476,
+    "tpex": null
+   },
+   {
+    "date": "2026-07-28",
+    "index": 41603.36,
+    "amount": 8726,
+    "tpex": null
+   },
+   {
+    "date": "2026-07-29",
+    "index": 40039.18,
+    "amount": 11492,
+    "tpex": null
+   },
+   {
+    "date": "2026-07-30",
+    "index": 39933.3,
+    "amount": 11469,
+    "tpex": null
+   },
+   {
+    "date": "2026-07-31",
+    "index": 43119.75,
+    "amount": 8877,
+    "tpex": null
+   },
+   {
+    "date": "2026-08-03",
+    "index": 43386.41,
+    "amount": 8855,
+    "tpex": null
+   },
+   {
+    "date": "2026-08-04",
+    "index": 43360.66,
+    "amount": 10870,
+    "tpex": null
+   },
+   {
+    "date": "2026-08-05",
+    "index": 44611.6,
+    "amount": 12002,
+    "tpex": null
+   },
+   {
+    "date": "2026-08-06",
+    "index": 44396.7,
+    "amount": 9741,
+    "tpex": null
+   },
+   {
+    "date": "2026-08-07",
+    "index": 44225.91,
+    "amount": 8508,
+    "tpex": null
+   },
+   {
+    "date": "2026-08-10",
+    "index": 44928.76,
+    "amount": 8804,
+    "tpex": null
+   },
+   {
+    "date": "2026-08-11",
+    "index": 45120.72,
+    "amount": 9021,
+    "tpex": null
+   },
+   {
+    "date": "2026-08-12",
+    "index": 45518.07,
+    "amount": 8927,
+    "tpex": null
+   },
+   {
+    "date": "2026-08-13",
+    "index": 46021.48,
+    "amount": 11040,
+    "tpex": null
+   },
+   {
+    "date": "2026-08-14",
+    "index": 45811.01,
+    "amount": 11097,
+    "tpex": null
+   },
+   {
+    "date": "2026-08-17",
+    "index": 45857.27,
+    "amount": 9794,
+    "tpex": null
+   },
+   {
+    "date": "2026-08-18",
+    "index": 45308.68,
+    "amount": null,
+    "tpex": null
+   },
+   {
+    "date": "2026-08-19",
+    "index": 44719.35,
+    "amount": null,
+    "tpex": null
+   },
+   {
+    "date": "2026-08-20",
+    "index": 44933.74,
+    "amount": null,
+    "tpex": null
+   },
+   {
+    "date": "2026-08-21",
+    "index": 45224.29,
+    "amount": null,
+    "tpex": null
+   },
+   {
+    "date": "2026-08-24",
+    "index": 44762.32,
+    "amount": null,
+    "tpex": null
+   },
+   {
+    "date": "2026-08-25",
+    "index": 45169.46,
+    "amount": null,
+    "tpex": null
+   },
+   {
+    "date": "2026-08-26",
+    "index": 45832.62,
+    "amount": null,
+    "tpex": null
+   },
+   {
+    "date": "2026-08-27",
+    "index": 45975.22,
+    "amount": null,
+    "tpex": null
+   },
+   {
+    "date": "2026-08-28",
+    "index": 46331.45,
+    "amount": null,
+    "tpex": null
+   },
+   {
+    "date": "2026-08-31",
+    "index": 46128.47,
+    "amount": null,
+    "tpex": null
+   },
+   {
+    "date": "2026-09-01",
+    "index": 46948.72,
+    "amount": 11876,
+    "tpex": null
+   },
+   {
+    "date": "2026-09-02",
+    "index": 46164.72,
+    "amount": 9765,
+    "tpex": null
+   },
+   {
+    "date": "2026-09-03",
+    "index": 45857.66,
+    "amount": 9933,
+    "tpex": null
+   },
+   {
+    "date": "2026-09-04",
+    "index": 46551.13,
+    "amount": 8582,
+    "tpex": 2029
+   },
+   {
+    "date": "2026-09-07",
+    "index": 47326.27,
+    "amount": 9979,
+    "tpex": 2113
+   },
+   {
+    "date": "2026-09-08",
+    "index": 47105.78,
+    "amount": 9227,
+    "tpex": 2223
+   },
+   {
+    "date": "2026-09-09",
+    "index": 47183.36,
+    "amount": 8160,
+    "tpex": 2251
+   },
+   {
+    "date": "2026-09-10",
+    "index": 46940.49,
+    "amount": 7507,
+    "tpex": 1800
+   },
+   {
+    "date": "2026-09-11",
+    "index": 46184.85,
+    "amount": 7622,
+    "tpex": 1924
+   },
+   {
+    "date": "2026-09-14",
+    "index": 45862.52,
+    "amount": 6653,
+    "tpex": 1752
+   },
+   {
+    "date": "2026-09-15",
+    "index": 45511.49,
+    "amount": 6347,
+    "tpex": 1819
+   },
+   {
+    "date": "2026-09-16",
+    "index": 45848.9,
+    "amount": 6760,
+    "tpex": 1907
+   },
+   {
+    "date": "2026-09-17",
+    "index": 46288.0,
+    "amount": 8666,
+    "tpex": 2708
+   },
+   {
+    "date": "2026-09-18",
+    "index": 47180.75,
+    "amount": 11423,
+    "tpex": 2829
+   },
+   {
+    "date": "2026-09-21",
+    "index": 47718.84,
+    "amount": 8668,
+    "tpex": 2198
+   },
+   {
+    "date": "2026-09-22",
+    "index": 47800.17,
+    "amount": 10788,
+    "tpex": 2895
+   },
+   {
+    "date": "2026-09-23",
+    "index": 48157.29,
+    "amount": 8947,
+    "tpex": 2588
+   },
+   {
+    "date": "2026-09-24",
+    "index": 48024.6,
+    "amount": 7756,
+    "tpex": 2042
+   },
+   {
+    "date": "2026-09-29",
+    "index": 47631.96,
+    "amount": 8361,
+    "tpex": 1898
+   },
+   {
+    "date": "2026-09-30",
+    "index": 47940.13,
+    "amount": 9215,
+    "tpex": 2403
+   },
+   {
+    "date": "2026-10-01",
+    "index": 48353.49,
+    "amount": 8740,
+    "tpex": 2648
+   },
+   {
+    "date": "2026-10-02",
+    "index": 48475.74,
+    "amount": 9382,
+    "tpex": 2828
+   },
+   {
+    "date": "2026-10-05",
+    "index": 49712.04,
+    "amount": 12110,
+    "tpex": 3315
+   },
+   {
+    "date": "2026-10-06",
+    "index": 49822.55,
+    "amount": 10262,
+    "tpex": 2880
+   },
+   {
+    "date": "2026-10-07",
+    "index": 49806.37,
+    "amount": 9863,
+    "tpex": 3081
+   },
+   {
+    "date": "2026-10-08",
+    "index": 49313.44,
+    "amount": 9245,
+    "tpex": 2643
+   },
+   {
+    "date": "2026-10-12",
+    "index": 49301.96,
+    "amount": 8945,
+    "tpex": 2308
+   },
+   {
+    "date": "2026-10-13",
+    "index": 48341.31,
+    "amount": 12019,
+    "tpex": 2596
+   },
+   {
+    "date": "2026-10-14",
+    "index": 48625.83,
+    "amount": 9781,
+    "tpex": 2363
+   },
+   {
+    "date": "2026-10-15",
+    "index": 46969.87,
+    "amount": 14358,
+    "tpex": 2598
+   },
+   {
+    "date": "2026-10-16",
+    "index": 47111.26,
+    "amount": 9938,
+    "tpex": 2429
+   },
+   {
+    "date": "2026-10-19",
+    "index": 46822.08,
+    "amount": 8667,
+    "tpex": 2271
+   },
+   {
+    "date": "2026-10-20",
+    "index": 46292.93,
+    "amount": 8029,
+    "tpex": 2169
+   },
+   {
+    "date": "2026-10-21",
+    "index": 46887.77,
+    "amount": 8746,
+    "tpex": 2253
+   },
+   {
+    "date": "2026-10-22",
+    "index": 46041.43,
+    "amount": 9334,
+    "tpex": 2363
+   },
+   {
+    "date": "2026-10-27",
+    "index": 46096.23,
+    "amount": 10317,
+    "tpex": 1884
+   },
+   {
+    "date": "2026-10-28",
+    "index": 47035.58,
+    "amount": 7503,
+    "tpex": 1741
+   },
+   {
+    "date": "2026-10-29",
+    "index": 46368.33,
+    "amount": 8238,
+    "tpex": 2199
+   },
+   {
+    "date": "2026-10-30",
+    "index": 45211.83,
+    "amount": 9396,
+    "tpex": 2102
+   },
+   {
+    "date": "2026-11-02",
+    "index": 44920.14,
+    "amount": 7997,
+    "tpex": 1635
+   },
+   {
+    "date": "2026-11-03",
+    "index": 43307.54,
+    "amount": 10020,
+    "tpex": 2089
+   },
+   {
+    "date": "2026-11-04",
+    "index": 42948.91,
+    "amount": 11769,
+    "tpex": 2530
+   },
+   {
+    "date": "2026-11-05",
+    "index": 41574.72,
+    "amount": 9871,
+    "tpex": 1986
+   },
+   {
+    "date": "2026-11-06",
+    "index": 39701.64,
+    "amount": 13211,
+    "tpex": 1854
+   },
+   {
+    "date": "2026-11-09",
+    "index": 41661.7,
+    "amount": 8770,
+    "tpex": 1418
+   },
+   {
+    "date": "2026-11-10",
+    "index": 42711.92,
+    "amount": 10340,
+    "tpex": 2174
+   },
+   {
+    "date": "2026-11-11",
+    "index": 44257.15,
+    "amount": 8763,
+    "tpex": 2095
+   },
+   {
+    "date": "2026-11-12",
+    "index": 43091.87,
+    "amount": 10568,
+    "tpex": 2859
+   },
+   {
+    "date": "2026-11-13",
+    "index": 43675.12,
+    "amount": 9516,
+    "tpex": 2267
+   },
+   {
+    "date": "2026-11-16",
+    "index": 41040.08,
+    "amount": 9031,
+    "tpex": 1788
+   },
+   {
+    "date": "2026-11-17",
+    "index": 40092.11,
+    "amount": 10129,
+    "tpex": 1841
+   },
+   {
+    "date": "2026-11-18",
+    "index": 40194.91,
+    "amount": 10752,
+    "tpex": 2220
+   },
+   {
+    "date": "2026-11-19",
+    "index": 38426.89,
+    "amount": 9430,
+    "tpex": 1419
+   },
+   {
+    "date": "2026-11-20",
+    "index": 36033.29,
+    "amount": 9353,
+    "tpex": 990
+   },
+   {
+    "date": "2026-11-23",
+    "index": 36811.89,
+    "amount": 11137,
+    "tpex": 1767
+   },
+   {
+    "date": "2026-11-24",
+    "index": 40122.35,
+    "amount": 4326,
+    "tpex": 545
+   },
+   {
+    "date": "2026-11-25",
+    "index": 38195.43,
+    "amount": 12298,
+    "tpex": 1600
+   },
+   {
+    "date": "2026-11-26",
+    "index": 39151.81,
+    "amount": 8453,
+    "tpex": 1292
+   },
+   {
+    "date": "2026-11-27",
+    "index": 39308.08,
+    "amount": 6947,
+    "tpex": 1279
+   },
+   {
+    "date": "2026-11-30",
+    "index": 41119.55,
+    "amount": null,
+    "tpex": 1787
+   },
+   {
+    "date": "2026-12-01",
+    "index": 41540.04,
+    "amount": 10428,
+    "tpex": 1939
+   },
+   {
+    "date": "2026-12-02",
+    "index": 41252.01,
+    "amount": 10225,
+    "tpex": 2293
+   },
+   {
+    "date": "2026-12-03",
+    "index": 42043.09,
+    "amount": 7834,
+    "tpex": 1920
+   },
+   {
+    "date": "2026-12-04",
+    "index": 40963.46,
+    "amount": 8834,
+    "tpex": 2026
+   },
+   {
+    "date": "2026-12-07",
+    "index": 38886.28,
+    "amount": 6914,
+    "tpex": 1180
+   },
+   {
+    "date": "2026-12-08",
+    "index": 38976.81,
+    "amount": 6299,
+    "tpex": 1579
+   },
+   {
+    "date": "2026-12-09",
+    "index": 38633.29,
+    "amount": 5562,
+    "tpex": null
+   }
+  ],
+  "rt": {
+   "z": 38633.29,
+   "y": 38976.81,
+   "t": "13:33:00",
+   "d": "20261209"
+  },
+  "year": 2026,
+  "ytd": {
+   "twse": 222738453788341.0,
+   "tpex": 51734574471556.0,
+   "days": 225,
+   "months": 12
+  }
+ },
+ "yt": [
+  {
+   "channel": "小Lin说",
+   "videos": [
+    {
+     "id": "p5bC9gIP3hQ",
+     "title": "全球怎么同时陷入国债危机了？",
+     "at": "4 天前",
+     "fallback": true,
+     "comments": [
+      {
+       "likes": "1857",
+       "author": "@77627angel",
+       "text": "在看這部影片的人們，我祝福你們在2027年每一天都快快樂樂，健健康康，萬事順利。"
+      },
+      {
+       "likes": "1308",
+       "author": "@nikzhang-h1r",
+       "text": "也是难为小 Lin 了，把中国“通缩”问题的词说了一个遍，但就是不能说“通缩”这两个词。哈哈哈"
+      },
+      {
+       "likes": "980",
+       "author": "@HanLaoBan",
+       "text": "我不想知道各国政府是怎么脱身的。我只想知道我该怎么脱身😢"
+      },
+      {
+       "likes": "384",
+       "author": "@WKC00",
+       "text": "剪辑队要加鸡腿，这剪辑太精致了"
+      },
+      {
+       "likes": "346",
+       "author": "@wing2262",
+       "text": "《代際剝削》 國債 可簡單理解為中年人借老人的存款花,再讓年輕人以後還的故事"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "channel": "游庭皓的財經皓角",
+   "videos": [
+    {
+     "id": "d6vS6KW4sWc",
+     "title": "2026/12/9(三)輝達連五跌 台股還有救?升息在即 美股扛得住?【早晨財經速解讀】",
+     "at": "直播時間：5 小時前",
+     "fallback": false,
+     "comments": [
+      {
+       "likes": "35",
+       "author": "@johnchen2000",
+       "text": "沒關係，讓輝達跌吧，一次跌好跌滿。跌到谷底之後，就只能往上漲了"
+      },
+      {
+       "likes": "17",
+       "author": "@yutinghaofinance",
+       "text": "00:00 市場總覽 04:30 輝達風暴外溢 07:00 台灣走私案 10:30 管制趨嚴 13:00 成本壓力 15:15 AI國產化 19:00 推論邏輯線 21:00 台灣角色 25:00 利率衝擊 30:00 總結"
+      },
+      {
+       "likes": "17",
+       "author": "@000000000000419",
+       "text": "搞那麼多 還是要死死抓著輝達 證明美國也很需要輝達"
+      },
+      {
+       "likes": "10",
+       "author": "@林俊宏-r4l",
+       "text": "看來，皓哥壓力也很大，變的謹慎了！"
+      },
+      {
+       "likes": "7",
+       "author": "@tungyilin7720",
+       "text": "發現皓哥哽咽了，再撐一下就過了。"
+      }
+     ]
+    },
+    {
+     "id": "DQK3vMy1OMo",
+     "title": "2026/12/8(二)輝達風暴擴大 台股還要跌多久?散戶人踩人 誰在倒貨?【早晨財經速解讀】",
+     "at": "直播時間：1 天前",
+     "fallback": false,
+     "comments": [
+      {
+       "likes": "142",
+       "author": "@WordBath",
+       "text": "本日金句: 很多人學東西都只學表面。投資最怕的不是學不會，而是學得有模有樣，卻忘了學習的本意是什麼。"
+      },
+      {
+       "likes": "39",
+       "author": "@h瑋",
+       "text": "最後是在悲壯什麼啦！哈哈哈"
+      },
+      {
+       "likes": "38",
+       "author": "@KaizerSoce888",
+       "text": "哈哈，终于又有国巨剧场了。。。期待下一集。。。。"
+      },
+      {
+       "likes": "25",
+       "author": "@ruru123-d5e",
+       "text": "為什麼老是是國巨…每次看到都忍不住笑了😂"
+      },
+      {
+       "likes": "22",
+       "author": "@yutinghaofinance",
+       "text": "00:00 市場總覽 05:30 12月行情 07:00 台股追蹤 09:45 籌碼清洗 15:00 輝達外溢 19:55 管制風暴 23:10 晶圓產能緊繃 26:20 製造業復興 29:00 AI資本支出 31:00 學習真相 34:0"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "channel": "Nicolas 楊應超",
+   "videos": [
+    {
+     "id": "Foi9OnV4njw",
+     "title": "比特幣腰斬！緊急警告：舊密碼即將失效！2027「後量子硬體大換機潮」引爆，6檔半導體受惠股深度解析！",
+     "at": "1 天前",
+     "fallback": false,
+     "comments": [
+      {
+       "likes": "41",
+       "author": "@Olivia0121",
+       "text": "团长我还挂在光和韩股的山顶。。"
+      },
+      {
+       "likes": "27",
+       "author": "@therealtruepower",
+       "text": "恕我直言，你現在提資安概念股的時間點太晚了，行業未來會持續發展，但股價已經提前反應到快完了，現在進去買風險極高"
+      },
+      {
+       "likes": "21",
+       "author": "@cphafa",
+       "text": "最近發現好多蜜蜂翅膀刺著： 頂好冷  我在山"
+      },
+      {
+       "likes": "12",
+       "author": "@yzone7788",
+       "text": "感谢分享，不过从技术角度来说，换后量子加密并不需要大规模更换、扩容硬件设备，尤其是对内存的增量是KB级别的，现有的cpu算力也完全够用，跟AI大模型产生的需求完全不能比。本人是计算机行业从业者，以上观点供参考。"
+      },
+      {
+       "likes": "10",
+       "author": "@nicolasyounglive",
+       "text": "👉 點擊moomoo開戶大禮包：https://start.moomoo.com/0Io1EX 美股券商moomoo新客大禮：最高可獲得$1000 英偉達股票+ 8.1% APY （限時 2 個月）+200USD 怎樣領取： 1. 點擊鏈接"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "channel": "工商時報",
+   "videos": [
+    {
+     "id": "h90AmMsFMmQ",
+     "title": "【2026 New Futures 期貨學術與實務交流研討會】 精華影片@cteevideo",
+     "at": "58 分鐘前",
+     "fallback": false,
+     "comments": []
+    },
+    {
+     "id": "_Vm-8VJ3DQ4",
+     "title": "金融界奧斯卡「菁業獎」揭曉！金融業不只拚獲利！下一個競爭關鍵是什麼？金研院董事長雷仲達談以人為本的金融 Ft.台灣金融研訓院董事長 雷仲達【#名家來了】@cteevideo​",
+     "at": "20 小時前",
+     "fallback": false,
+     "comments": []
+    },
+    {
+     "id": "2s8KipwJhCU",
+     "title": "直播#LIVE｜領航資本市場・壯大護國群山【2026金融前瞻10年論壇】@cteevideo",
+     "at": "直播時間：1 天前",
+     "fallback": false,
+     "comments": []
+    }
+   ]
+  }
+ ]
+}
